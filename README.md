@@ -21,4 +21,41 @@ I'm designing and building it end to end: the sound, the interface and the [webs
 
 Simple on top, a full pedalboard underneath.
 
+## Screens
+
+<img src="docs/vox/family.jpg" alt="Tiger Bass, Tiger Vox and Tiger Guitar" width="100%">
+
+### Tiger Bass
+
+<img src="docs/bass/banner.jpg" alt="Tiger Bass: stadium two-piece bass rig" width="100%">
+
+<p align="center">
+  <img src="docs/bass/live-screens.gif" alt="The guitar rig's live screens reacting as the scene switches from Riff to Solo to Drop" width="100%">
+  <br><sub>Every pedal has a live screen. Here the guitar rig reacts as the scene flips from Riff to Solo to Drop.</sub>
+</p>
+
+<img src="docs/bass/hero.jpg" alt="Top bar: presets, scenes, Voice, tempo, Learn input, cab IR and quality" width="100%">
+
+<img src="docs/bass/guitar-rig.jpg" alt="The full drag-and-drop guitar rig" width="100%">
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="docs/bass/pedal-oct.jpg" alt="Poly Octave"><br><b>Poly Octave</b><br><sub>Polyphonic, so chords stay in tune</sub></td>
+<td align="center" width="25%"><img src="docs/bass/pedal-fuzz.jpg" alt="Mammoth fuzz"><br><b>Mammoth</b><br><sub>Sub-heavy fuzz with Bias and Mids</sub></td>
+<td align="center" width="25%"><img src="docs/bass/pedal-bend.jpg" alt="Treadle"><br><b>Treadle</b><br><sub>Whammy-style pitch, ride it by hand</sub></td>
+<td align="center" width="25%"><img src="docs/bass/pedal-amp.jpg" alt="Sixty-Five amps"><br><b>Sixty-Five</b><br><sub>Twin amps, cabs or your own IR</sub></td>
+</tr>
+</table>
+
+<img src="docs/bass/stage.jpg" alt="Stage: Twin doubler, Sixty-Five amps, Stage Mix and master meters" width="100%">
+
+<img src="docs/bass/plugin-window.jpg" alt="Tiger Bass running as a plug-in, with the gold pedalboard in its window" width="100%">
+
+### Tiger Vox
+
+<img src="docs/vox/banner.jpg" alt="Tiger Vox: rock vocals, one knob" width="100%">
+
+<img src="docs/vox/knob.jpg" alt="The Big Knob and how three parameters scale from clean to the preset and into the push zone" width="100%">
+<sub>Every parameter moves along its own curve as the Big Knob turns. No dry/wet blend, so no phasing.</sub>
+
 [tiger-studio.vercel.app](https://tiger-studio.vercel.app) · [Get launch updates](https://tiger-studio.vercel.app)
